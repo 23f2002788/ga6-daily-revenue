@@ -1,0 +1,100 @@
+GA6 DAILY REVENUE — EXTRACTION AND PUBLICATION INSTRUCTIONS
+============================================================
+
+Purpose
+-------
+Produce report.json for the assignment “The chart without a CSV”.
+The report must contain the assignment ID and exact whole-dollar values for
+all dates D01–D12. Include README.md and this extract.txt in the same commit.
+
+Assignment ID
+-------------
+a659512f6776b60bb12db8cf
+
+EXACT VALUES RECORDED
+---------------------
+Week 1:
+D01 = 94469
+D02 = 87939
+D03 = 48010
+D04 = 81020
+D05 = 43917
+D06 = 82136
+
+Week 2:
+D07 = 35324
+D08 = 25754
+D09 = 20023
+D10 = 19449
+D11 = 95611
+D12 = 27875
+
+IMPORTANT: These are the values displayed by the chart's date-value
+readout, not estimates based on bar heights or the y-axis.
+
+PROCEDURE FOR ANOTHER AGENT
+---------------------------
+1. Open the GA6 course/assignment page using the student's already-authorized
+   browser session. Do not ask the student to share passwords, cookies,
+   sign-in URLs, access tokens, or other credentials in a public repository.
+
+2. Open the “The chart without a CSV” question and open the chart link.
+   Read the assignment ID shown on the chart. Confirm that it is exactly:
+   a659512f6776b60bb12db8cf
+
+3. Select Week 1. Click each date button or its bar (D01, D02, D03, D04,
+   D05, D06), one at a time. For each date, record the exact integer shown
+   in the “Dxx · USD” readout. Do not estimate from the chart axis.
+
+4. Select Week 2. Repeat for D07, D08, D09, D10, D11, and D12. Record the
+   exact integer shown in the readout for each date.
+
+5. Check that there are exactly 12 distinct date keys, D01 through D12,
+   and that every value is a whole-dollar integer.
+
+6. Create report.json with this structure:
+   {
+     "assignment": "a659512f6776b60bb12db8cf",
+     "values": {
+       "D01": 94469,
+       "D02": 87939,
+       "D03": 48010,
+       "D04": 81020,
+       "D05": 43917,
+       "D06": 82136,
+       "D07": 35324,
+       "D08": 25754,
+       "D09": 20023,
+       "D10": 19449,
+       "D11": 95611,
+       "D12": 27875
+     }
+   }
+
+7. Keep report.json, README.md, and extract.txt together in the same Git
+   commit. Validate report.json with a JSON parser before committing.
+
+8. Push the commit to a public GitHub repository. Do not include student
+   email addresses, sign-in links, quiz-signing URLs, browser storage state,
+   cookies, API keys, personal access tokens, or other secrets in any file.
+
+9. Obtain the full 40-character commit SHA. Construct the direct GitHub file
+   permalink in this form:
+   https://github.com/OWNER/REPOSITORY/blob/FULL_40_CHARACTER_COMMIT_SHA/report.json
+
+10. Submit that report.json permalink in the assignment's submission field.
+    Use the full commit SHA, not main, master, or another branch name.
+
+11. Check the assignment page for the saved/graded status. If it says the
+    report is waiting for grading, allow the course system to retry grading.
+    Do not assume “saved” means “graded”.
+
+Safety and accuracy checks
+--------------------------
+- Never publish login credentials, tokens, cookies, signed quiz URLs, or
+  student email addresses.
+- Never substitute rounded visual estimates for the exact date readout.
+- Confirm the assignment ID and all 12 date values before submission.
+- The chart may close; the exact values above were transcribed from the
+  screenshots supplied for this report. If independently rechecking later,
+  the chart may no longer be available.
